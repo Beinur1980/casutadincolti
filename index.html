@@ -338,8 +338,6 @@ footer .brand{font-family:var(--f-display);font-size:1.4rem;color:var(--on-deep)
       <button class="big" data-i="0"><img src="img/ceata-terasa.jpg" alt="Terasa de lemn deasupra unei mări de ceață, dimineața" loading="lazy"><figcaption>Dimineață pe terasă</figcaption></button>
       <button class="tall" data-i="1"><img src="img/fatada.jpg" alt="Fațada A-frame din lemn și sticlă" loading="lazy"><figcaption>Fațada de sticlă</figcaption></button>
       <button class="tall" data-i="2"><img src="img/ceaun.jpg" alt="Ceaun pe pirostrii deasupra focului, la amurg" loading="lazy"><figcaption>Ceaunul pe foc</figcaption></button>
-      <button class="wide" data-i="3"><img src="img/vale.jpg" alt="Valea văzută de pe terasă, vara" loading="lazy"><figcaption>Valea, vara</figcaption></button>
-      <button data-i="4"><img src="img/ciubar-seara.jpg" alt="Ciubărul încălzit pe lemne, seara" loading="lazy"><figcaption>Ciubărul seara</figcaption></button>
       <button data-i="5"><img src="img/hamac.jpg" alt="Hamac sub un nuc" loading="lazy"><figcaption>Hamacul</figcaption></button>
       <button class="tall" data-i="6"><img src="img/pe-deal.jpg" alt="Căsuța și ciubărul pe deal, vara" loading="lazy"><figcaption>Căsuța pe deal</figcaption></button>
       <button data-i="7"><img src="img/gratar.jpg" alt="Grătar cu jar și priveliște spre munte" loading="lazy"><figcaption>Grătarul</figcaption></button>
@@ -347,7 +345,7 @@ footer .brand{font-family:var(--f-display);font-size:1.4rem;color:var(--on-deep)
       <button class="wide" data-i="9"><img src="img/rasarit.jpg" alt="Răsărit peste valea cu ceață" loading="lazy"><figcaption>Răsărit</figcaption></button>
       <button data-i="10"><img src="img/curcubeu.jpg" alt="Curcubeu deasupra pădurii" loading="lazy"><figcaption>După ploaie</figcaption></button>
     </div>
-    <div class="all-head"><h3>Toate fotografiile</h3><p>53 de fotografii · apăsați pe oricare ca s-o măriți</p></div>
+    <div class="all-head"><h3>Toate fotografiile</h3><p>39 de fotografii · apăsați pe oricare ca s-o măriți</p></div>
     <div class="allgrid" id="allgrid"></div>
   </div>
 </section>
@@ -611,7 +609,7 @@ render();update();
 })();
 // ===== Galerie, toate fotografiile și filmulețe, cu mărire =====
 (function(){
-  const ALL=[["g001",315,420],["g004",315,420],["g005",315,420],["g007",315,420],["g009",315,420],["g013",315,420],["g014",315,420],["g020",315,420],["g025",315,420],["g026",315,420],["g027",315,420],["g028",315,420],["g029",315,420],["g030",315,420],["g031",315,420],["g032",315,420],["g034",315,420],["g035",315,420],["g036",315,420],["g037",315,420],["g039",315,420],["g045",315,420],["g046",315,420],["g048",315,420],["g050",315,420],["g051",315,420],["g052",420,315],["g053",420,315],["g054",420,315],["g056",315,420],["g060",315,420],["g061",315,420],["g063",315,420],["g067",315,420],["g068",315,420],["g069",315,420],["g070",315,420],["g071",315,420],["g073",315,420],["g074",315,420],["g077",315,420],["g079",315,420],["g081",315,420],["g082",315,420],["g085",315,420],["g086",315,420],["g087",315,420],["g090",315,420],["g093",315,420],["g096",315,420],["g097",315,420],["g099",315,420],["g101",315,420]], VID=[["WA0037",18],["WA0038",10],["WA0039",2],["WA0040",18],["WA0047",7],["WA0052",8],["WA0053",20],["WA0059",24],["WA0060",14],["WA0061",8],["WA0062",27],["WA0065",9],["WA0066",3],["WA0067",27],["WA0069",10],["WA0070",17],["WA0071",20],["WA0073",18],["WA0074",9],["WA0075",13],["WA0077",20],["WA0079",14],["WA0081",17],["WA0082",22],["WA0083",27]];
+  const ALL=[["g001",315,420],["g004",315,420],["g005",315,420],["g007",315,420],["g009",315,420],["g013",315,420],["g020",315,420],["g027",315,420],["g028",315,420],["g029",315,420],["g031",315,420],["g034",315,420],["g035",315,420],["g036",315,420],["g037",315,420],["g039",315,420],["g045",315,420],["g046",315,420],["g048",315,420],["g050",315,420],["g051",315,420],["g060",315,420],["g061",315,420],["g063",315,420],["g067",315,420],["g068",315,420],["g070",315,420],["g071",315,420],["g073",315,420],["g077",315,420],["g079",315,420],["g081",315,420],["g082",315,420],["g085",315,420],["g090",315,420],["g093",315,420],["g097",315,420],["g099",315,420],["g101",315,420]], VID=[["WA0037",18],["WA0038",10],["WA0039",2],["WA0040",18],["WA0047",7],["WA0052",8],["WA0053",20],["WA0059",24],["WA0060",14],["WA0061",8],["WA0062",27],["WA0065",9],["WA0066",3],["WA0067",27],["WA0069",10],["WA0070",17],["WA0071",20],["WA0073",18],["WA0074",9],["WA0075",13],["WA0077",20],["WA0079",14],["WA0081",17],["WA0082",22],["WA0083",27]];
   const ag=document.getElementById('allgrid'),vg=document.getElementById('vgrid');
   ag.innerHTML=ALL.map((a,n)=>'<button data-full="img/all/'+a[0]+'.jpg" data-cap="Fotografia '+(n+1)+'"><img src="img/all/t/'+a[0]+'.jpg" width="'+a[1]+'" height="'+a[2]+'" alt="Fotografie de la Căsuța din Colți, '+(n+1)+' din '+ALL.length+'" loading="lazy" decoding="async"></button>').join('');
   vg.innerHTML=VID.map((v,n)=>'<button data-video="video/'+v[0]+'.mp4" data-cap="Filmulețul '+(n+1)+'" aria-label="Pornește filmulețul '+(n+1)+'"><img src="img/poster/'+v[0]+'.jpg" alt="" loading="lazy"><span class="play"></span><span class="dur">0:'+String(v[1]).padStart(2,'0')+'</span></button>').join('');
