@@ -9,4 +9,4 @@ Site de prezentare pentru Căsuța din Colți (Colți, jud. Buzău).
 ## Setări în Netlify
 Project configuration → Environment variables:
 - `AIRBNB_ICAL` – linkul „Export calendar” din Airbnb
-- `BOOKING_ICAL` – linkul „Export calendar” din Booking
+- `BOOKING_ICAL` – linkul „Export calendar” din Booking actualizare
