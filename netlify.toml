@@ -1,3 +1,19 @@
 [build]
   publish = "."
   functions = "netlify/functions"
+
+# Linkuri măsurate din bio-uri (apar ca pagini separate în Cloudflare Web Analytics)
+[[redirects]]
+  from = "/tt"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/ig"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/fb"
+  to = "/index.html"
+  status = 200
