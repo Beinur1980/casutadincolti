@@ -27,15 +27,28 @@ function busyDays(ics) {
   return out;
 }
 
+// Uneori Airbnb sau Booking nu răspund la timp: încearcă de 3 ori, cu pauză scurtă.
+async function getIcal(u) {
+  let last;
+  for (let i = 0; i < 3; i++) {
+    try {
+      const r = await fetch(u, { headers: { 'User-Agent': 'CasutaDinColti-Calendar/1.0' }, signal: AbortSignal.timeout(6000) });
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      const t = await r.text();
+      if (!t.includes('BEGIN:VCALENDAR')) throw new Error('nu e iCal');
+      return t;
+    } catch (e) { last = e; await new Promise(res => setTimeout(res, 700 * (i + 1))); }
+  }
+  throw last;
+}
+
 export default async () => {
   const urls = [process.env.AIRBNB_ICAL, process.env.BOOKING_ICAL].filter(Boolean);
   const all = new Set();
   const sources = [];
   for (const u of urls) {
     try {
-      const r = await fetch(u, { headers: { 'User-Agent': 'CasutaDinColti-Calendar/1.0' } });
-      if (!r.ok) throw new Error('HTTP ' + r.status);
-      busyDays(await r.text()).forEach(d => all.add(d));
+      busyDays(await getIcal(u)).forEach(d => all.add(d));
       sources.push({ ok: true });
     } catch (e) {
       sources.push({ ok: false });
